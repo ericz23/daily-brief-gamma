@@ -1,0 +1,21 @@
+{
+  "runner": "agent-with-gamma-mcp",
+  "language": "en",
+  "timezone": null,
+  "scope": ["world", "United States", "economy", "technology", "science"],
+  "selection": {
+    "main_stories_target": 5,
+    "optional_briefs_max": 3,
+    "freshness": "New developments by the fixed edition cutoff; explicitly label older context."
+  },
+  "editorial": {
+    "default_words_per_scene_target": [25, 45],
+    "voice": "Short, concrete, plain language. Keep essential qualifications visible.",
+    "narrative": "Let the reporting determine the storyline. Do not invent causal links.",
+    "interaction": "Each control must reveal evidence, enable a useful comparison, or clarify uncertainty.",
+    "music": false
+  },
+  "output": {"format": "html", "quality": "max"},
+  "schedule": {"enabled": false, "local_time": null, "timezone": null},
+  "publishing": {"automatic_public_sharing": false}
+}

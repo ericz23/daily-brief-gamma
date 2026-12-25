@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-25",
+  "cutoff": "2026-12-25T20:45:00Z",
+  "timezone": "America/Costa_Rica",
+  "title": "A day off. An unfinished world.",
+  "narrative": "Start with a child at a Christmas tree in Ukraine. Move through the limits of a truce, the uncertainty of an intercepted object, and the work of storm recovery. Turn from immediate safety to next year's public choices, then to the human purpose of technology. These events form an editorial journey, not a claim of shared causation.",
+  "stories": [
+    {
+      "id": "ukraine",
+      "headline": "A quieter sky is not the end of the war",
+      "summary": "U.S. military monitors reported no major long-range strikes. Both sides reported harm near the front; Reuters could not independently verify those claims.",
+      "event_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "status": "reported",
+      "source_ids": [
+        "reuters-tree",
+        "reuters-truce"
+      ],
+      "notes": "The opening Christmas-tree visit happened December 24 and was reported December 25. The truce assessment is a December 25 development.",
+      "role": "main"
+    },
+    {
+      "id": "finland",
+      "headline": "Finland assesses what crossed its sky",
+      "summary": "Authorities assessed the object intercepted December 23 as highly likely a Russian Kh-101. Deliberate targeting of Finland was not established.",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-25",
+      "status": "reported",
+      "source_ids": [
+        "finland-assessment",
+        "nordic-baltic"
+      ],
+      "role": "main"
+    },
+    {
+      "id": "us-weather",
+      "headline": "The storm leaves a recovery day",
+      "summary": "ABC reported more than 240,500 utility customers without power Friday morning, including more than 122,600 in Maine. NWS observations and the next-storm forecast are shown separately.",
+      "event_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "status": "reported",
+      "source_ids": [
+        "abc-outages",
+        "nws-new-york"
+      ],
+      "role": "main"
+    },
+    {
+      "id": "japan",
+      "headline": "Japan proposes where next year's money goes",
+      "summary": "Cabinet approved a FY2027 budget proposal with planned spending of 151.7 trillion yen. Parliamentary enactment is not claimed.",
+      "event_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "status": "proposed",
+      "source_ids": [
+        "japan-budget-index",
+        "japan-budget-table"
+      ],
+      "role": "main"
+    },
+    {
+      "id": "vatican",
+      "headline": "What should technology serve?",
+      "summary": "Pope Leo XIV's Christmas Day homily addressed AI and human dignity. This is his viewpoint, not a new policy.",
+      "event_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "status": "viewpoint",
+      "source_ids": [
+        "vatican-homily"
+      ],
+      "role": "main"
+    },
+    {
+      "id": "china",
+      "headline": "China sets higher spending as a priority",
+      "summary": "The fiscal conference statement called for higher spending in 2027 without specifying a total amount.",
+      "event_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "status": "proposed",
+      "source_ids": [
+        "china-fiscal"
+      ],
+      "role": "brief"
+    },
+    {
+      "id": "nigeria",
+      "headline": "A false food-handout report precedes a crush",
+      "summary": "Police reported at least 19 deaths in Calabar and said no rice distribution was taking place. The immediate trigger remained under investigation.",
+      "event_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "status": "reported",
+      "source_ids": [
+        "reuters-calabar"
+      ],
+      "role": "brief"
+    },
+    {
+      "id": "bangladesh",
+      "headline": "A party announces a return plan",
+      "summary": "Hasina's party announced a planned December 28 return. The edition does not report the return as completed.",
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-25",
+      "status": "proposed",
+      "source_ids": [
+        "reuters-bangladesh"
+      ],
+      "role": "brief"
+    },
+    {
+      "id": "s106",
+      "headline": "An image to end the day",
+      "summary": "NASA selected S106 for today's Astronomy Picture of the Day. Actual X-ray, optical/infrared and composite images show different views of the same region.",
+      "event_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "status": "image_selection",
+      "source_ids": [
+        "nasa-apod",
+        "chandra-layers"
+      ],
+      "notes": "Image selection date, not a new discovery; underlying collection published December 16.",
+      "role": "visual_coda"
+    }
+  ],
+  "sources": [
+    {
+      "id": "reuters-tree",
+      "publisher": "Reuters",
+      "title": "Christmas tree visit under netting",
+      "url": "https://www.reuters.com/world/ukraine-truce-lets-davyd-6-marvel-his-first-big-christmas-tree-2026-12-25/",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "reuters-truce",
+      "publisher": "Reuters",
+      "title": "U.S. military assessment of the Ukraine truce",
+      "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "finland-assessment",
+      "publisher": "Office of the President of Finland",
+      "title": "Assessment of December 23 airspace incident",
+      "url": "https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "nordic-baltic",
+      "publisher": "Office of the President of Finland",
+      "title": "Nordic-Baltic leaders statement",
+      "url": "https://www.presidentti.fi/joint-statement-by-the-leaders-of-the-nordic-baltic-eight/",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "abc-outages",
+      "publisher": "ABC News",
+      "title": "Friday-morning storm and outage snapshot",
+      "url": "https://abcnews.com/US/winter-storm-brings-heavy-midwest-snow-threatens-holiday/story?id=139142805",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "nws-new-york",
+      "publisher": "National Weather Service, via NOAA READY",
+      "title": "New York forecast discussion: December 25, 12:24 EST",
+      "url": "https://www.ready.noaa.gov/ready2-bin/state.pl?product=discuss&state=ny",
+      "published_at": "2026-12-25T17:24:00Z",
+      "accessed_at": "2026-12-25",
+      "notes": "Dynamic URL; the pilot used the stated issuance. Later visits may return a different forecast."
+    },
+    {
+      "id": "japan-budget-index",
+      "publisher": "Japan Ministry of Finance",
+      "title": "FY2027 government budget proposal",
+      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "japan-budget-table",
+      "publisher": "Japan Ministry of Finance",
+      "title": "FY2027 budget framework PDF",
+      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/02.pdf",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "vatican-homily",
+      "publisher": "The Holy See",
+      "title": "Christmas Day homily",
+      "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "china-fiscal",
+      "publisher": "China Ministry of Finance",
+      "title": "Fiscal conference statement",
+      "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "reuters-calabar",
+      "publisher": "Reuters",
+      "title": "Calabar crowd crush",
+      "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "reuters-bangladesh",
+      "publisher": "Reuters",
+      "title": "Party announcement of planned Hasina return",
+      "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "nasa-apod",
+      "publisher": "NASA",
+      "title": "S106: December 25 image selection",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "published_at": "2026-12-25",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "chandra-layers",
+      "publisher": "Chandra X-ray Observatory",
+      "title": "Winter image collection and telescope layers",
+      "url": "https://chandra.si.edu/photo/2026/winter/more.html",
+      "published_at": "2026-12-16",
+      "accessed_at": "2026-12-25"
+    }
+  ],
+  "data_points": [
+    {
+      "id": "outages-total",
+      "label": "Utility customers without power, more than",
+      "value": 240500,
+      "unit": "utility customers",
+      "as_of": "2026-12-25",
+      "source_ids": [
+        "abc-outages"
+      ],
+      "kind": "lower_bound",
+      "notes": "Friday-morning snapshot, not a live count. Exact snapshot timestamp unavailable in archived notes."
+    },
+    {
+      "id": "outages-maine",
+      "label": "Maine utility customers without power, more than",
+      "value": 122600,
+      "unit": "utility customers",
+      "as_of": "2026-12-25",
+      "source_ids": [
+        "abc-outages"
+      ],
+      "kind": "lower_bound",
+      "notes": "A separate lower bound. Do not divide by the national lower bound to infer a share."
+    },
+    {
+      "id": "calabar-deaths",
+      "label": "Calabar deaths reported by police, at least",
+      "value": 19,
+      "unit": "people",
+      "as_of": "2026-12-25",
+      "source_ids": [
+        "reuters-calabar"
+      ],
+      "kind": "lower_bound"
+    },
+    {
+      "id": "jp-total",
+      "label": "FY2027 proposed spending total",
+      "value": 151.7,
+      "exact_value": 151.6587,
+      "unit": "trillion JPY",
+      "as_of": "2026-12-25",
+      "period": "FY2027 proposal",
+      "source_ids": [
+        "japan-budget-table"
+      ],
+      "kind": "plan",
+      "notes": "Display rounded to one decimal. Source units of 100 million yen converted to trillion yen."
+    },
+    {
+      "id": "jp-taxes",
+      "label": "Tax revenue",
+      "value": 99.8,
+      "exact_value": 99.761,
+      "unit": "trillion JPY",
+      "as_of": "2026-12-25",
+      "period": "FY2027 proposal",
+      "source_ids": [
+        "japan-budget-table"
+      ],
+      "kind": "plan",
+      "notes": "Display rounded to one decimal. Source units of 100 million yen converted to trillion yen."
+    },
+    {
+      "id": "jp-borrowing",
+      "label": "New government borrowing",
+      "value": 39.5,
+      "exact_value": 39.512,
+      "unit": "trillion JPY",
+      "as_of": "2026-12-25",
+      "period": "FY2027 proposal",
+      "source_ids": [
+        "japan-budget-table"
+      ],
+      "kind": "plan",
+      "notes": "Display rounded to one decimal. Source units of 100 million yen converted to trillion yen."
+    },
+    {
+      "id": "jp-other",
+      "label": "Other revenue",
+      "value": 12.4,
+      "exact_value": 12.3857,
+      "unit": "trillion JPY",
+      "as_of": "2026-12-25",
+      "period": "FY2027 proposal",
+      "source_ids": [
+        "japan-budget-table"
+      ],
+      "kind": "plan",
+      "notes": "Display rounded to one decimal. Source units of 100 million yen converted to trillion yen."
+    },
+    {
+      "id": "jp-general",
+      "label": "General spending",
+      "value": 91.2,
+      "exact_value": 91.2034,
+      "unit": "trillion JPY",
+      "as_of": "2026-12-25",
+      "period": "FY2027 proposal",
+      "source_ids": [
+        "japan-budget-table"
+      ],
+      "kind": "plan",
+      "notes": "Display rounded to one decimal. Source units of 100 million yen converted to trillion yen."
+    },
+    {
+      "id": "jp-local",
+      "label": "Local-government transfers",
+      "value": 25.8,
+      "exact_value": 25.7896,
+      "unit": "trillion JPY",
+      "as_of": "2026-12-25",
+      "period": "FY2027 proposal",
+      "source_ids": [
+        "japan-budget-table"
+      ],
+      "kind": "plan",
+      "notes": "Display rounded to one decimal. Source units of 100 million yen converted to trillion yen."
+    },
+    {
+      "id": "jp-debt",
+      "label": "Debt servicing: principal and interest",
+      "value": 34.7,
+      "exact_value": 34.6657,
+      "unit": "trillion JPY",
+      "as_of": "2026-12-25",
+      "period": "FY2027 proposal",
+      "source_ids": [
+        "japan-budget-table"
+      ],
+      "kind": "plan",
+      "notes": "Display rounded to one decimal. Source units of 100 million yen converted to trillion yen."
+    },
+    {
+      "id": "jp-bond-share",
+      "label": "Reported bond dependence",
+      "value": 26.1,
+      "unit": "percent",
+      "as_of": "2026-12-25",
+      "period": "FY2027 proposal",
+      "source_ids": [
+        "japan-budget-table"
+      ],
+      "kind": "plan"
+    }
+  ],
+  "gamma": {
+    "format": "html",
+    "quality": "max",
+    "status": "completed",
+    "url": "https://gamma.app/docs/2jg5xxcp56b00fs?source=mcp&client=chatgpt",
+    "generation_id": "gen_sHRawyNsoFCCC59kHmrrQ",
+    "edit_id": "Ob2Y7LQIVCkGqWple7ZWF",
+    "credits_reported": {
+      "generation": 1043,
+      "revision": 355,
+      "total": 1398
+    }
+  },
+  "review": {
+    "status": "passed",
+    "notes": [
+      "Passed the documented editorial and source-code checks; see audit.md for exact scope.",
+      "Hosted click-through and visual/mobile review were not independently completed because the browser reached a sign-in page.",
+      "Gamma reported successful interaction and responsive-layout checks; that report is distinct from independently observed checks."
+    ],
+    "checks": {
+      "sources": "passed",
+      "numbers": "passed",
+      "html_and_javascript": "passed",
+      "hosted_clicks": "not_tested",
+      "hosted_visual_mobile": "not_tested",
+      "gamma_rendered_checks": "provider_reported"
+    }
+  },
+  "archive": {
+    "manifest_provenance": "Reconstructed from the completed pilot audit and returned output on December 25, 2026. No new news research or Gamma generation was performed for repository packaging.",
+    "date_precision": "Source access times are date-only because individual exact retrieval timestamps were not retained. Publication timestamps are date-only unless an exact, zoned issuance was recorded.",
+    "html_file": "experience.html",
+    "audit_file": "audit.md",
+    "external_assets": "HTML references external Google Fonts and Gamma-hosted image assets. It is not a complete offline asset bundle."
+  }
+}
